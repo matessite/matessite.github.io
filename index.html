@@ -91,7 +91,15 @@
 <script>
 
 const $=id=>document.getElementById(id),shell=$('siteShell'),stage=$('introStage'),right=$('legacyRight');
-right.appendChild($('legacyArtwork').cloneNode(true));
+/* Each shutter gets its own full-viewport iframe. Cloning an iframe does not clone its loaded document. */
+const leftFrame=document.querySelector('#legacyLeft .legacy-art-frame');
+const rightFrame=document.createElement('iframe');
+rightFrame.className='legacy-art-frame';
+rightFrame.title='Pantalla de bloqueo de Lazarus';
+rightFrame.setAttribute('scrolling','no');
+rightFrame.setAttribute('loading','eager');
+rightFrame.src=leftFrame.getAttribute('src');
+right.appendChild(rightFrame);
 let introTimers=[];
 function finishIntro(){introTimers.forEach(clearTimeout);stage.classList.add('opening','after-open');shell.classList.add('ready');introTimers.push(setTimeout(()=>stage.classList.add('closing'),250));introTimers.push(setTimeout(()=>stage.remove(),1250));}
 $('skipIntro').addEventListener('click',finishIntro);
