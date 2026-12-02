@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="ca">
+<html lang="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#080a12">
 <title>MATESSITE — Game Hub</title>
-<meta name="description" content="La biblioteca de jocs de Matessite. Descobreix, busca i juga.">
+<meta name="description" content="La biblioteca de juegos de Matessite. Descubre, busca y juega.">
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap');
 :root{color-scheme:dark;--bg:#080a12;--panel:#101522;--panel2:#151d2d;--line:#27334a;--text:#f4f7ff;--muted:#9ba9c0;--cyan:#51f6e2;--pink:#ff4e9b;--purple:#9b70ff}
@@ -34,16 +34,16 @@ main{max-width:1440px;margin:auto;padding:0 clamp(18px,5vw,76px) 90px}
 </head>
 <body>
 <div class="intro" id="intro" aria-hidden="true"><div class="intro-image"><img class="left" id="introLeft" alt=""><img class="right" id="introRight" alt=""></div><div class="intro-word">MATE<span>SITE</span></div></div>
-<header class="topbar"><a class="brand" href="#">MATE<span>SITE</span></a><nav class="nav"><a href="#recommended">Recomanats</a><a href="#recent">Recents</a><a href="#library">Biblioteca</a></nav><div class="status">SYSTEM ONLINE</div></header>
+<header class="topbar"><a class="brand" href="#">MATE<span>SITE</span></a><nav class="nav"><a href="#recommended">Recomendados</a><a href="#recent">Recientes</a><a href="#library">Biblioteca</a></nav><div class="status">SYSTEM ONLINE</div></header>
 <main>
 <section class="hero">
-<div><div class="eyebrow">YOUR NEXT GAME STARTS HERE</div><h1>ENTRA.<br><em>JUGA.</em><br>REPETEIX.</h1><p class="hero-copy">La teva zona de jocs. Descobreix nous títols, recupera les partides que has deixat a mitges i troba el teu pròxim vici.</p><div class="hero-actions"><a class="btn btn-primary" href="#library">Explora els jocs ↘</a><a class="btn btn-ghost" href="#recommended">Descobreix</a></div></div>
-<div class="hero-art"><div class="corner tl"></div><div class="hero-frame"><img id="heroImage" alt="Joc destacat"><div class="hero-overlay"><small>FEATURED GAME</small><h2 id="heroTitle">CARREGANT...</h2></div></div><div class="corner br"></div></div>
+<div><div class="eyebrow">TU PRÓXIMA PARTIDA EMPIEZA AQUÍ</div><h1>ENTRA.<br><em>JUEGA.</em><br>REPITE.</h1><p class="hero-copy">Tu zona de juegos. Descubre nuevos títulos, retoma las partidas que dejaste a medias y encuentra tu próximo vicio.</p><div class="hero-actions"><a class="btn btn-primary" href="#library">Explorar juegos ↘</a><a class="btn btn-ghost" href="#recommended">Descubrir</a></div></div>
+<div class="hero-art"><div class="corner tl"></div><div class="hero-frame"><img id="heroImage" alt="Juego destacado"><div class="hero-overlay"><small>FEATURED GAME</small><h2 id="heroTitle">CARREGANT...</h2></div></div><div class="corner br"></div></div>
 </section>
-<section class="section" id="recommended"><div class="section-head"><div><div class="section-kicker">HANDPICKED FOR YOU</div><h2>JOCS RECOMANATS</h2></div><span class="section-note">Una selecció per començar fort.</span></div><div class="games-grid" id="recommendedGrid"></div></section>
-<section class="section" id="recent"><div class="section-head"><div><div class="section-kicker">PICK UP WHERE YOU LEFT OFF</div><h2>JUGATS RECENTMENT</h2></div><span class="section-note">Es desa en aquest dispositiu.</span></div><div class="games-grid" id="recentGrid"><div class="empty">Encara no has obert cap joc. Tria'n un i apareixerà aquí.</div></div></section>
-<section class="section" id="library"><div class="section-head"><div><div class="section-kicker">THE FULL COLLECTION</div><h2>TOTA LA BIBLIOTECA</h2></div><span class="count" id="gameCount">LOADING...</span></div><div class="search-wrap"><input id="searchInput" class="search" type="search" placeholder="Cerca per nom, descripció o etiqueta..." aria-label="Cerca jocs"><span class="count">SEARCH DATABASE</span></div><div class="tagbar" id="tagBar"></div><div class="games-grid" id="gamesGrid"><div class="empty">Carregant biblioteca...</div></div></section>
-<footer class="footer"><span><strong>MATESSITE</strong> · GAME HUB</span><span>Fet per jugar. No per perdre el temps al menú.</span></footer>
+<section class="section" id="recommended"><div class="section-head"><div><div class="section-kicker">SELECCIONADOS PARA TI</div><h2>JUEGOS RECOMENDADOS</h2></div><span class="section-note">Una selección para empezar fuerte.</span></div><div class="games-grid" id="recommendedGrid"></div></section>
+<section class="section" id="recent"><div class="section-head"><div><div class="section-kicker">VUELVE A DONDE LO DEJASTE</div><h2>JUGADOS RECIENTEMENTE</h2></div><span class="section-note">Se guarda en este dispositivo.</span></div><div class="games-grid" id="recentGrid"><div class="empty">Todavía no has abierto ningún juego. Elige uno y aparecerá aquí.</div></div></section>
+<section class="section" id="library"><div class="section-head"><div><div class="section-kicker">LA COLECCIÓN COMPLETA</div><h2>TODA LA BIBLIOTECA</h2></div><span class="count" id="gameCount">CARGANDO...</span></div><div class="search-wrap"><input id="searchInput" class="search" type="search" placeholder="Buscar por nombre, descripción o etiqueta..." aria-label="Cerca jocs"><span class="count">BUSCAR EN LA BASE DE DATOS</span></div><div class="tagbar" id="tagBar"></div><div class="games-grid" id="gamesGrid"><div class="empty">Cargando biblioteca...</div></div></section>
+<footer class="footer"><span><strong>MATESSITE</strong> · GAME HUB</span><span>Hecho para jugar. No para perder el tiempo en el menú.</span></footer>
 </main>
 <script>
 const STORAGE_KEY='matessite_recent_games_v1';
@@ -56,7 +56,7 @@ function parseLine(line){
  const parts=raw.split('--').map(clean);
  const [href,title,thumb='',description='',tags='']=parts;
  if(!href||!title)return null;
- return {href,title,thumb,description:description||'Prepara’t per jugar. Descobreix aquest títol a Matessite.',tags:tags.split(',').map(clean).filter(Boolean)};
+ return {href,title,thumb,description:description||'Prepara’t per jugar. Descubrir aquest títol a Matessite.',tags:tags.split(',').map(clean).filter(Boolean)};
 }
 function readRecent(){try{return JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]')}catch{return []}}
 function remember(game){try{const list=readRecent().filter(item=>item.href!==game.href);list.unshift({href:game.href,title:game.title,thumb:game.thumb});localStorage.setItem(STORAGE_KEY,JSON.stringify(list.slice(0,8)))}catch{}}
@@ -75,7 +75,7 @@ function renderLibrary(){
  const query=clean($('searchInput').value).toLocaleLowerCase();
  const filtered=games.filter(game=>(activeTag==='TOTS'||game.tags.some(t=>t.toLocaleLowerCase()===activeTag.toLocaleLowerCase()))&&[game.title,game.description,...game.tags].join(' ').toLocaleLowerCase().includes(query));
  $('gamesGrid').replaceChildren();
- if(!filtered.length){const empty=document.createElement('div');empty.className='empty';empty.textContent='No hem trobat cap joc amb aquesta cerca.';$('gamesGrid').append(empty)}
+ if(!filtered.length){const empty=document.createElement('div');empty.className='empty';empty.textContent='No hemos encontrado ningún juego con esa búsqueda.';$('gamesGrid').append(empty)}
  else filtered.forEach(game=>$('gamesGrid').append(makeCard(game)));
  $('gameCount').textContent=filtered.length+' / '+games.length+' JOCS';
 }
@@ -88,7 +88,7 @@ function renderRecent(){
  const recent=readRecent();$('recentGrid').replaceChildren();
  let found=0;
  recent.forEach(item=>{const game=games.find(g=>g.href===item.href);if(game){$('recentGrid').append(makeCard(game));found++}});
- if(!found){const empty=document.createElement('div');empty.className='empty';empty.textContent='Encara no has obert cap joc. Tria’n un i apareixerà aquí.';$('recentGrid').append(empty)}
+ if(!found){const empty=document.createElement('div');empty.className='empty';empty.textContent='Todavía no has abierto ningún juego. Elige uno y aparecerá aquí.';$('recentGrid').append(empty)}
 }
 async function init(){
  try{
@@ -98,10 +98,10 @@ async function init(){
   const featured=games.find(g=>g.thumb)||games[0];
   $('heroImage').src=featured.thumb||FALLBACK_IMAGE;$('heroImage').onerror=()=>{$('heroImage').src=FALLBACK_IMAGE};
   $('heroTitle').textContent=featured.title;
-  $('introLeft').src=featured.thumb||FALLBACK_IMAGE;$('introRight').src=featured.thumb||FALLBACK_IMAGE;
+  $('introLeft').src='./assets/matessite-intro.jpg';$('introRight').src='./assets/matessite-intro.jpg';
   renderTags();renderLibrary();renderRecent();
-  if(!sessionStorage.getItem('matessite_intro_seen')){sessionStorage.setItem('matessite_intro_seen','1');setTimeout(()=>$('intro').classList.add('done'),1550)}else $('intro').classList.add('done');
- }catch(error){console.error(error);$('gamesGrid').innerHTML='<div class="empty">No s’ha pogut carregar GAMENAMES. Revisa que el fitxer existeixi i sigui accessible.</div>';$('gameCount').textContent='ERROR'}
+  setTimeout(()=>$('intro').classList.add('done'),1900);
+ }catch(error){console.error(error);$('gamesGrid').innerHTML='<div class="empty">No se ha podido cargar GAMENAMES. Comprueba que el archivo exista y sea accesible.</div>';$('gameCount').textContent='ERROR'}
 }
 $('searchInput').addEventListener('input',renderLibrary);
 init();
