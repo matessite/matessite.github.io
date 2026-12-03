@@ -1,8 +1,8 @@
 # MATESSITE — GAMENAMES
-# Format: ruta -- Títol -- URL_MINIATURA -- Descripció -- etiqueta1,etiqueta2,etiqueta3
-# Exemple: /games/joc.html -- Nom del joc -- https://exemple.com/imatge.jpg -- Descripció breu del joc -- acció,arcade,2 jugadors
-# Els camps de descripció i etiquetes són opcionals. Mantén els separadors -- en aquest ordre.
-# Les línies que comencen per # són comentaris i no es mostren a la web.
+# Formato: ruta -- Título -- URL_MINIATURA -- Descripción -- categoría,etiqueta1,etiqueta2
+# Ejemplo: /games/juego.html -- Nombre del juego -- https://ejemplo.com/imagen.jpg -- Breve descripción del juego -- Acción,arcade,2 jugadores
+# La categoría debe ser la primera etiqueta. Mantén los separadores -- en este orden.
+# Las líneas que empiezan por # son comentarios y no se muestran en la web.
 
 /games/bitlife.html -- Bitlife -- https://play-lh.googleusercontent.com/fUM-UyywXxjC8soxAZdIlxJrlRRXmql8wkE426SHzft4lJycSKVd2jCYQQX1BEG9Xw -- BitLife te permite crear una vida desde cero y tomar decisiones sobre estudios, trabajo, relaciones y dinero. -- Simulación,gestión,vida
 /games/papascupcake.html -- Papa's Cupcakeria -- https://img.poki-cdn.com/cdn-cgi/image/quality=78,width=1200,height=1200,fit=cover,f=png/94373042e426d38ffec1bccdd1c06be4.png -- Prepara cupcakes, atiende a tus clientes y gestiona tu propia pastelería en este juego de cocina. -- Simulación,cocina,gestión
